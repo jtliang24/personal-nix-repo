@@ -177,7 +177,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   unpackPhase = ''
     ar x $src
-    tar xvf data.tar.zst
+    tar xvf data.tar.*
   '';
 
   rpath = lib.makeLibraryPath deps + ":" + lib.makeSearchPathOutput "lib" "lib64" deps;
