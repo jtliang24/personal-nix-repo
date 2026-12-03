@@ -1,17 +1,17 @@
 {
-  "version": "1.0.118",
+  "version": "1.0.119",
   "platforms": {
     "aarch64-darwin": {
       "suffix": "darwin-arm64",
-      "hash": "sha256-v0VU2zATypRWxM7crTGxNqrrjAru/fSCwIa9N+me7mw="
+      "hash": "sha256-C/ATDS2QTru8SPLhl/vhtCpJsAQYVKSGCziMj33lf54="
     },
     "aarch64-linux": {
       "suffix": "linux-arm64",
-      "hash": "sha256-giX1LTz1R45EAT+X9nkVUFEFNgM6/NB65B+YNlbuFeM="
+      "hash": "sha256-NvHPu0xyL3VdJYBwJhSDyIAWQatYycGDIyDG2gE2Bis="
     },
     "x86_64-linux": {
       "suffix": "linux-x64",
-      "hash": "sha256-TqLH8pkRS28bRJ2wwmSX8CjJFBgNYAz4SrtQZf1uJZo="
+      "hash": "sha256-mWQex8HAfkdUwLZgWcdhDueQIO3IzNswg19CZ43a2Xs="
     }
   }
 }
