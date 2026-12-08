@@ -7,15 +7,15 @@
 }:
 buildGoLatestModule (finalAttrs: {
   pname = "gh-aw";
-  version = "1.2.2";
+  version = "1.4.8";
   src = fetchFromGitHub {
     owner = "github";
     repo = "gh-aw";
     tag = "v${finalAttrs.version}";
-    sha256 = "sha256-juQLEjflVZch3iq/1rBz9tf7ecTdhlLgSxMXNsirXmw=";
+    sha256 = "sha256-XVKtIBs3drmyCHDye9Q6Mq9CdL00apTkZfmwgvxpAr0=";
   };
 
-  vendorHash = "sha256-cjz7FLnBdWN9iwF/qGS0t1LZKTZyTYfCY/ggKqpySCo=";
+  vendorHash = "sha256-e6iIBxMIxvQd4oil6pPBAF0ppjJlchC88FuY1c12WAc=";
 
   subPackages = [ "cmd/gh-aw" ];
   doInstallCheck = true;
