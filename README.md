@@ -66,16 +66,16 @@ nix run github:jtliang24/personal-nix-repo#antigravity-cli
 
 | Package                   | Version                      | Description                                                                                                 | Platforms      |
 | :------------------------ | :--------------------------- | :---------------------------------------------------------------------------------------------------------- | :------------- |
-| **antigravity-cli**       | 1.5.27                        | Official CLI for Antigravity.                                                                               | Linux, Darwin  |
+| **antigravity-cli**       | 1.5.28                        | Official CLI for Antigravity.                                                                               | Linux, Darwin  |
 | **antigravity-ide**       | 2.10.0                        | Agentic development platform, evolving the IDE into the agent-first era.                                    | Linux, Darwin  |
 | **ArtixGameLauncher**     | 2.20                         | Artix Games Launcher (appimage launcher), packaged for non-NixOS systems.                                   | `x86_64-linux` |
-| **codex**                 | 0.175.0                      | Lightweight coding agent that runs in your terminal.                                                        | Linux, Darwin  |
+| **codex**                 | 0.177.0                      | Lightweight coding agent that runs in your terminal.                                                        | Linux, Darwin  |
 | **gh-aw**                 | 1.4.8                       | GitHub CLI extension for Actions Workflow management.                                                       | All            |
 | **github-copilot-cli**    | 1.0.124                       | Github Copilot coding agent directly in your terminal.                                                      | All            |
 | **neovimConfigured**      | -                            | Personal Neovim configuration using `nvf` (lightweight version).                                            | All            |
 | **neovimConfigured-full** | -                            | Personal Neovim configuration using `nvf` (full version with LSPs, CodeCompanion, and Markdown extensions). | All            |
 | **orchard-music**         | 2.0.13-canary.1               | YouTube Music client with smart crossfade, synced lyrics, offline playback, and more.                       | `x86_64-linux` |
-| **warp-terminal**         | 0.2026.12.02.08.21.stable_02 | Rust-based terminal reimagined for the 21st century.                                                        | Linux, Darwin  |
+| **warp-terminal**         | 0.2026.12.09.08.19.stable_01 | Rust-based terminal reimagined for the 21st century.                                                        | Linux, Darwin  |
 | **wavebox**               | 159.3.49-2                   | The Wavebox productivity browser.                                                                           | `x86_64-linux` |
 
 > [!IMPORTANT]
