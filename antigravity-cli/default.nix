@@ -10,22 +10,22 @@ let
   system_dict = {
     x86_64-linux = {
       name = "linux_x64";
-      hash = "sha256:5aa8b7ef5fe9c5d008bfceeb9db6ad9519f5a4be4b32d15711e5991e9138d076";
+      hash = "sha256:e27ebe5049e0dd31d5d7340ac02375e15cacc892e879050343ad2446ffb35a5b";
     };
     aarch64-linux = {
       name = "linux_arm64";
-      hash = "sha256:821aa8ed33fc494b53f178b1a77b6fb9e9bbb4fd3f9e41ea32fb6ded19be4d08";
+      hash = "sha256:81645d3773b58e47a172b714110cc86ac98ff3533d60bd6169b736234817fa32";
     };
     aarch64-darwin = {
       name = "mac_arm64";
-      hash = "sha256:34752db78cee0e846f225385ed9d8d5db021a06c106758638b778fdccdd65d51";
+      hash = "sha256:635d63a0ef40890a9f5ed2079278925e3de568ae543e777309ead23b33699c82";
     };
   };
   inherit (stdenv.hostPlatform) system;
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "antigravity-cli";
-  version = "1.5.31";
+  version = "1.5.32";
 
   strictDeps = true;
   __structuredAttrs = true;
