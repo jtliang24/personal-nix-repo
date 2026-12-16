@@ -12,22 +12,22 @@ let
   system_dict = {
     x86_64-linux = {
       target = "x86_64-unknown-linux-musl";
-      hash = "sha256:5723c51c71532ed4b14f842a1378b1662ec893164613f639aa61a6bdb13248e9";
+      hash = "sha256:493626d618ba486c9322d273f475d28ab55d45301c4827f148b702a39377a84d";
     };
     aarch64-linux = {
       target = "aarch64-unknown-linux-musl";
-      hash = "sha256:708fa553af00bb0ced3695b4d461517a27274aa95bb0d4431061e71f962c0f94";
+      hash = "sha256:bff839b7a3e92e73b3258f3edf5c518ce2c14d25541430f1e74f8bbb2fcaeb5c";
     };
     aarch64-darwin = {
       target = "aarch64-apple-darwin";
-      hash = "sha256:3bde8796924a26ba7a424aca76c739634bad495517d605b712dbf0a1c565c32c";
+      hash = "sha256:a039520624ee9051173c11d88c46a3623d8820e17315176586573b2d3b651f8a";
     };
   };
   inherit (stdenv.hostPlatform) system;
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "codex";
-  version = "0.177.4";
+  version = "0.178.0";
 
   strictDeps = true;
   __structuredAttrs = true;
