@@ -157,11 +157,11 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "wavebox";
-  version = "159.3.54-2";
+  version = "159.3.55-2";
 
   src = fetchurl {
     url = "https://download.wavebox.app/stable/linux/deb/amd64/wavebox_${finalAttrs.version}_amd64.deb";
-    hash = "sha256-BRuxNncnlnuOhPzuQnofdPt8yLbNk3MojMDsCSRxRbQ=";
+    hash = "sha256-KU83gXAXYA9mlX0tZXowh+XdRQJ9+bcXSehUfgN21/A=";
   };
 
   nativeBuildInputs = [
