@@ -75,7 +75,7 @@ nix run github:jtliang24/personal-nix-repo#antigravity-cli
 | **neovimConfigured**      | -                            | Personal Neovim configuration using `nvf` (lightweight version).                                            | All            |
 | **neovimConfigured-full** | -                            | Personal Neovim configuration using `nvf` (full version with LSPs, CodeCompanion, and Markdown extensions). | All            |
 | **orchard-music**         | 2.0.14-canary.1               | YouTube Music client with smart crossfade, synced lyrics, offline playback, and more.                       | `x86_64-linux` |
-| **warp-terminal**         | 0.2026.12.16.08.18.stable_00 | Rust-based terminal reimagined for the 21st century.                                                        | Linux, Darwin  |
+| **warp-terminal**         | 0.2026.12.30.08.15.stable_01 | Rust-based terminal reimagined for the 21st century.                                                        | Linux, Darwin  |
 | **wavebox**               | 159.3.55-2                   | The Wavebox productivity browser.                                                                           | `x86_64-linux` |
 
 > [!IMPORTANT]
